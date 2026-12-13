@@ -12,4 +12,57 @@
   .list-container {
     display: none;
   }
+
+  .hero-container {
+    margin: 0 1em;
+  }
+
+  .hero-header {
+    font-size: 3.6rem;
+  }
+
+  .hero-content {
+    font-size: 1.5rem;
+  }
+
+  .hero-img {
+    max-width: 100%;
+  }
+
+  .client__msg {
+    font-size: 1.5rem;
+  }
+
+  .logo-hero-features {
+    width: 12rem;
+  }
+
+  .company-logo {
+    margin: 0 4rem;
+  }
+
+  .how {
+    padding: 0 6rem;
+  }
+
+  .features-section {
+    margin: 0 2rem 7em;
+    line-height: 1;
+  }
+
+  .para-text {
+    line-height: 1;
+  }
+
+  .meal__container {
+    margin: 0 4rem 3rem;
+  }
+
+  .content-img {
+    width: 25rem;
+  }
+  .content__container {
+    gap: 3rem;
+    justify-content: center;
+  }
 }
