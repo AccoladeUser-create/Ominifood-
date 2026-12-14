@@ -60,6 +60,7 @@
 
   .content-img {
     width: 20rem;
+    height: 34rem;
   }
   .content__container {
     gap: 3rem;
@@ -113,6 +114,10 @@
 
   .first-content {
     padding: 1rem;
+  }
+
+  .contentList {
+    font-size: 1.4rem;
   }
 
   .price__subheading {
@@ -202,6 +207,7 @@
 
   .content-img {
     width: 100%;
+    height: 55rem;
   }
 
   .contentList {
