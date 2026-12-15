@@ -514,6 +514,9 @@ ion-icon {
   padding: 2rem 0 2rem;
 }
 
+.naira {
+  font-size: 2.65rem;
+}
 .starter-card {
   display: flex;
   flex-direction: column;
