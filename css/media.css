@@ -291,4 +291,9 @@
     padding-left: 5rem;
     padding-right: 5rem;
   }
+
+  .meal__container {
+    margin: 0 1.75rem 2rem;
+    padding: 2rem 1.65rem;
+  }
 }
