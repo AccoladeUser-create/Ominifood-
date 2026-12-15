@@ -273,3 +273,22 @@
     gap: 3rem;
   }
 }
+
+@media (max-width: 550px) {
+  .reg__container {
+    margin: 2rem 1.75rem;
+    padding: 2rem 1.75rem;
+  }
+
+  .reg__content {
+    height: 80rem;
+  }
+  .form label {
+    margin-bottom: 1rem;
+  }
+
+  .footer_container {
+    padding-left: 5rem;
+    padding-right: 5rem;
+  }
+}
